@@ -1,0 +1,19 @@
+display_name: "内网安全防护设备招投标商机雷达"
+display_name_en: "Intranet Security Protection Equipment Tender Radar"
+short_description: "发现内网安全防护设备采购商机，核验隔离、准入、终端与审计设备的品目、授权许可与部署验收条款"
+description: "查询以内网安全防护设备为标的的招标公告、中标（成交）结果、采购意向与变更澄清，覆盖内网边界与隔离设备（安全隔离网闸、光闸与单向导入、内外网隔离、内网防火墙、安全域与微隔离）、接入与准入控制（网络准入控制 NAC、准入网关、终端准入）、终端与主机防护（内网终端安全管理、违规外联管控、外设与 U 盘管控、主机安全与 EDR）、审计与运维管控（堡垒机、内网运维审计、日志与数据库审计、网络行为审计）、数据防护与监测（数据防泄漏 DLP、内网流量分析、资产测绘、态势感知设备）及零信任内网访问设备，以及设备供货、部署实施与验收交付。按项目类别、地区、时间、金额、采购人和企业筛选，输出项目清单、关键字段、公告原文链接与核验状态；默认全国近30天第1页，分析默认近6个月采样。设备品目、型号规格、数量、性能指标、授权与许可、部署方式、供货与实施、验收与质保一律以公告原文为准，不预设品牌型号与参数，不评价防护能力，不代为选型、报价或投标。"
+default_prompt: "使用 $intranet-security-protection-tender-opportunity-radar 查找内网安全防护设备采购商机，并依据公告核验隔离、准入、终端与审计设备的品目、授权许可、部署与验收条款。"
+examples_zh:
+  - "查全国近30天内网安全防护设备采购的招标公告，先看第1页。"
+  - "核验这份内网安全设备招标是否写明网闸与准入设备的品目、数量、授权许可、部署方式与验收要求。"
+  - "分析近6个月内网安全防护设备公告的地区分布，区分设备供货、供货含部署实施与内网安全建设总包中的设备分项，说明样本范围与限制。"
+examples_en:
+  - "Find intranet security protection equipment tenders nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states the categories, quantities, licences, deployment and acceptance requirements for security gaps and NAC devices."
+  - "Analyze the regional distribution of intranet security equipment notices over the last six months, separating supply, supply with deployment, and equipment line items in bundled projects, and state the sample limits."
+interface:
+  display_name: "内网安全防护设备招投标商机雷达"
+  short_description: "发现内网安全防护设备采购商机，核验隔离、准入、终端与审计设备的品目、授权许可与部署验收条款"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $intranet-security-protection-tender-opportunity-radar 查找并核验内网安全防护设备采购商机。"
